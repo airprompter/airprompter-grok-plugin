@@ -41,11 +41,16 @@ plugin.
   and keeps the resulting token in its own credential store.
 - No credential, client id, scope, or customer identifier is packaged here.
 - The plugin registers no hooks, commands, or agents. The shared skill bundles
-  optional install and verification scripts. The production skill uses MCP for runs.
+  optional install, verification, and upload scripts. The production skill uses MCP for runs.
   In development, the install helper uses a single-use AirPrompter install token
-  with `https://api-dev.airprompter.com` and downloads files from
+  with `https://api.airprompter.dev` and downloads files from
   `https://d3e65ddf0mnnkp.cloudfront.net`. It verifies files before saving them
   and does not execute downloaded files.
+- The bundled `upload` helper runs only when you ask to import a skill folder
+  or .zip from your computer. It makes one request, to
+  `https://api.airprompter.com`, and sends a single-use upload token, the
+  skill files as one zip (or your .zip as given), and that zip's SHA-256 hash
+  and size.
 
 ## Large results
 
