@@ -8,7 +8,7 @@
   },
   "homepage": "https://airprompter.com",
   "repository": "https://github.com/airprompter/airprompter-grok-plugin",
-  "license": "MIT",
+  "license": "BSD-3-Clause",
   "keywords": [
     "airprompter",
     "air prompter",

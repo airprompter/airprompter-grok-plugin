@@ -60,4 +60,4 @@ full result in the session folder. Long workflows can exceed that; raise
 
 ## License
 
-MIT. See `LICENSE`.
+BSD-3-Clause. See `LICENSE`.
